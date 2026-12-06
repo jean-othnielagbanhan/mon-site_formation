@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>jean-othniel</h1>
+        <nav>
+            <ul>
+                <li><a href="/mon-site/index.html">Accueil</a></li>
+                <li><a href="/mon-site/ma-ville.html">Ma ville</a></li>
+                <li><a href="/mon-site/plats.html">Mes plats</a></li>
+                <li><a href="/mon-site/contact.html">Me contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Ecris-moi</h2>
+        </section>
+        <form action="">
+            <div>
+                <label for="nom">ton nom</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            <div>
+                <label for="email">ton email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="date">date du rendez-vous</label>
+                <input type="date" id="date" name="date">
+            </div>
+            <div>
+                <label for="nombre">nombre de personnes prévus</label>
+                <input type="number" id="nombre" name="nombre">
+            </div>
+            <div>
+                <label for="sujet">sujet de ton message</label>
+                <select name="sujet" id="sujet" required>
+                    <option value="">choisis un sujet</option>
+                    <option value="une question">une question</option>
+                    <option value="un projet d'ensemble">un projet d'ensemble</option>
+                    <option value="autre chose">autre chose</option>
+                </select>
+            </div>
+            <div>
+                <label for="message">ton message</label>
+                <textarea name="message" id="message" rows="5"></textarea>
+            </div>
+            <button>Envoyer</button>
+        </form>
+    </main>
+    <footer>
+        <p>Page créer par Jean-Othniel en novembre 2026</p>
+    </footer>
+
+</body>
+</html>
