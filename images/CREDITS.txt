@@ -1,0 +1,10 @@
+Photos libres de droits, venant de Wikimedia Commons.
+
+alloco.jpg   : "Alloco (frites de bananes)", par Chado07, licence CC BY-SA 4.0
+               https://commons.wikimedia.org/wiki/File:Alloco_(frites_de_bananes).jpg
+garba.jpg    : "Le Garba", par Didierwiki, domaine public (CC0)
+               https://commons.wikimedia.org/wiki/File:Le_Garba.jpg
+kedjenou.jpg : "Kedjenou", par Serein, licence CC BY-SA 3.0
+               https://commons.wikimedia.org/wiki/File:Kedjenou.JPG
+
+Les photos ont été réduites à 600 pixels de large.
