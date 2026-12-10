@@ -1,3 +1,20 @@
 body{
-    background-color: burlywood;   
+    background-color: lightyellow;   
+    color: blueviolet;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1{
+    color: black;
+    font-size: 40px;
+}
+
+a{
+    color: green;
+    font-weight: 700;
+}
+
+footer{
+    text-align: center;
 }
