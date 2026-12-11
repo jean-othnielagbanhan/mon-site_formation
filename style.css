@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(255, 255, 247);   
+    color: black;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1, h2, a{
+    color: rgb(0, 0, 0);
+   
+}
+
+a{
+    font-weight: 700;
+}
+
+.intro{
+    size: 22px;
+}
+
+footer{
+    text-align: center;
+}
