@@ -19,6 +19,11 @@ a{
     size: 18 px;
 }
 
+.prix{
+    font-weight:700;
+    color:brown;
+}
+
 footer{
     text-align: center;
 }
